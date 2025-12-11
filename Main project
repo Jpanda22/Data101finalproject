@@ -1,0 +1,16 @@
+import numpy as np
+import matplotlib.pyplot as plt
+import pandas as pd
+
+# Load and display the primary dataset
+df = pd.read_csv("spreadspoke_scores.csv")
+
+# Remove weather-related columns (unnecessary for analysis)
+columns_to_delete = [
+    "weather_temperature",
+    "weather_wind_mph",
+    "weather_humidity",
+    "weather_detail"
+]
+df = df.drop(columns=columns_to_delete)
+print(df)
